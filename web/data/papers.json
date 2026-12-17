@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 16 Dec 2026 09:41:13 +0000",
-  "generated_at_iso": "2026-12-16T09:41:13.000333+00:00",
+  "generated_at": "Thu, 17 Dec 2026 02:01:02 +0000",
+  "generated_at_iso": "2026-12-17T02:01:02.706361+00:00",
   "config_source": "issue",
   "topics": [
     {
@@ -392,13 +392,13 @@
     "new_paper_count": 0,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-15T15:54:07.053554+00:00",
+    "collection_cutoff_iso": "2026-12-16T09:41:13.000333+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 1,
     "recent_history_days": 45,
-    "successful_fetches": 5,
-    "failed_fetches": 0,
+    "successful_fetches": 3,
+    "failed_fetches": 2,
     "retained_paper_count": 3,
     "retained_recent_low_count": 2,
     "dropped_low_relevance_count": 0,
